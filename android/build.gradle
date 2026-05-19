@@ -1,3 +1,31 @@
+// =============================================================================
+// android/build.gradle — PUMPT-AI-Labs fork (2026-05-20)
+//
+// WHY THIS FILE WAS BUMPED:
+//   PUMPT-AI-Labs fork of upstream capacitor-community/speech-recognition v7.0.1.
+//   Migrated to Capacitor 8 per upstream issue
+//   https://github.com/capacitor-community/speech-recognition/issues/126.
+//   See FORK_NOTES.md at repo root for the full why-this-fork-exists context.
+//
+// CAPACITOR 8 BASELINE (https://capacitorjs.com/docs/updating/plugins/8-0):
+//   - AGP raised: 8.7.2 -> 8.13.0
+//   - compileSdk raised: 35 -> 36 (Android 16; new edge-to-edge defaults,
+//     predictive back-gesture support, Photo Picker improvements)
+//   - minSdkVersion raised: 23 -> 24 (Android 7.0+; unlocks Java 8 stream
+//     APIs, JobScheduler improvements, RecyclerView refinements)
+//   - targetSdkVersion raised: 35 -> 36
+//   - Java 21 retained (Cap 8 supports 17+; 21 is the recommended)
+//   - Property syntax: use `=` operator on property assignments (Cap 8
+//     migration guide deprecates space-assignment syntax)
+//
+// THIS FORK'S DELTA vs upstream is JUST the version bumps above. Plugin
+// source code (android/src/main/java/com/getcapacitor/community/speechrecognition/
+// *.java) is UNCHANGED. The Capacitor plugin API is source-compatible
+// 7 -> 8 for this plugin's usage (pure Java, no Kotlin migration).
+//
+// WHEN UPSTREAM SHIPS A CAP 8 RELEASE, retire this fork — see FORK_NOTES.md.
+// =============================================================================
+
 ext {
     junitVersion = project.hasProperty('junitVersion') ? rootProject.ext.junitVersion : '4.13.2'
     androidxAppCompatVersion = project.hasProperty('androidxAppCompatVersion') ? rootProject.ext.androidxAppCompatVersion : '1.7.0'
@@ -11,6 +39,7 @@ buildscript {
         mavenCentral()
     }
     dependencies {
+        // Bumped 8.7.2 -> 8.13.0 per Capacitor 8 baseline.
         classpath 'com.android.tools.build:gradle:8.13.0'
     }
 }
@@ -19,9 +48,12 @@ apply plugin: 'com.android.library'
 
 android {
     namespace = "com.getcapacitor.community.speechrecognition.speechrecognition"
+    // compileSdk 35 -> 36 (Android 16) per Cap 8 baseline.
     compileSdk = project.hasProperty('compileSdkVersion') ? rootProject.ext.compileSdkVersion : 36
     defaultConfig {
+        // minSdkVersion 23 -> 24 (Android 7.0+) per Cap 8 baseline.
         minSdkVersion project.hasProperty('minSdkVersion') ? rootProject.ext.minSdkVersion : 24
+        // targetSdkVersion 35 -> 36 per Cap 8 baseline.
         targetSdkVersion project.hasProperty('targetSdkVersion') ? rootProject.ext.targetSdkVersion : 36
         versionCode 1
         versionName '1.0'
@@ -37,6 +69,7 @@ android {
         abortOnError = false
     }
     compileOptions {
+        // Java 21 retained — Cap 8 supports 17+, recommends 21.
         sourceCompatibility = JavaVersion.VERSION_21
         targetCompatibility = JavaVersion.VERSION_21
     }

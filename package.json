@@ -1,7 +1,7 @@
 {
-  "name": "@pumpt-ai-labs/capacitor-speech-recognition",
-  "version": "8.0.0",
-  "description": "A native plugin for speech recognition. Fork of @capacitor-community/speech-recognition with Capacitor 8 support.",
+  "name": "@capacitor-community/speech-recognition",
+  "version": "8.0.0-pumpt.0",
+  "description": "PUMPT-AI-Labs fork of @capacitor-community/speech-recognition v7.0.1 with Capacitor 8 support. See FORK_NOTES.md.",
   "main": "dist/plugin.cjs.js",
   "module": "dist/esm/index.js",
   "types": "dist/esm/index.d.ts",
@@ -11,7 +11,7 @@
     "android/build.gradle",
     "dist/",
     "ios/Plugin/",
-    "PumptCapacitorSpeechRecognition.podspec"
+    "CapacitorCommunitySpeechRecognition.podspec"
   ],
   "author": "Priyank Patel <priyank.patel@stackspace.ca>",
   "contributors": [
@@ -31,7 +31,8 @@
     "plugin",
     "native",
     "speech-recognition",
-    "capacitor-8"
+    "capacitor-8",
+    "pumpt-ai-labs-fork"
   ],
   "scripts": {
     "verify": "npm run verify:ios && npm run verify:android && npm run verify:web",
