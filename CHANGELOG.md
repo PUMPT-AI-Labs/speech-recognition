@@ -2,6 +2,23 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [8.0.0-pumpt.0](https://github.com/PUMPT-AI-Labs/speech-recognition) (2026-05-20) — PUMPT-AI-Labs fork
+
+PUMPT-AI-Labs fork of upstream v7.0.1, migrated to Capacitor 8. Will be retired when upstream ships a Cap 8 release ([upstream issue #126](https://github.com/capacitor-community/speech-recognition/issues/126)).
+
+### Breaking Changes
+
+- Renamed npm package to `@pumpt-ai-labs/capacitor-speech-recognition`.
+- Renamed podspec to `PumptCapacitorSpeechRecognition.podspec`.
+- Peer dep `@capacitor/core` raised to `>=8.0.0`. Existing Capacitor 7 consumers cannot install this fork — stay on upstream v7.0.1.
+- iOS deployment target 14.0 → 15.0 (per Capacitor 8 baseline).
+- Android: AGP 8.7.2 → 8.13.0, `compileSdk` 35 → 36, `minSdkVersion` 23 → 24, `targetSdkVersion` 35 → 36, Java 21.
+
+### Notes
+
+- Plugin Swift + Java source code is unchanged from upstream v7.0.1 (the Capacitor plugin API is source-compatible 7→8 for our usage).
+- TypeScript bumped to `~5.8.0` to align with PUMPT mobile SPA anchor.
+
 ### [7.0.1](https://github.com/capacitor-community/speech-recognition/compare/v7.0.0...v7.0.1) (2025-06-09)
 
 

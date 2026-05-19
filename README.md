@@ -1,4 +1,20 @@
-# Capacitor Speech Recognition Plugin
+# Capacitor Speech Recognition Plugin — PUMPT-AI-Labs fork
+
+**Status: PUMPT-AI-Labs fork of [`@capacitor-community/speech-recognition`](https://github.com/capacitor-community/speech-recognition) v7.0.1, migrated to Capacitor 8.**
+
+Published as `@pumpt-ai-labs/capacitor-speech-recognition` (or consumed via `git+https://github.com/PUMPT-AI-Labs/speech-recognition.git#main`).
+
+Migration delta from upstream v7.0.1 (2026-05-20):
+
+- `package.json`: peer dep `@capacitor/core` → `>=8.0.0`; renamed to `@pumpt-ai-labs/capacitor-speech-recognition`
+- `*.podspec` (renamed `PumptCapacitorSpeechRecognition.podspec`): `ios.deployment_target` 14.0 → 15.0
+- `android/build.gradle`: AGP 8.7.2 → 8.13.0, `compileSdk` 35 → 36, `minSdkVersion` 23 → 24, `targetSdkVersion` 35 → 36
+
+Tracking upstream issue: https://github.com/capacitor-community/speech-recognition/issues/126. When upstream ships a Cap 8 release, PUMPT will retire this fork.
+
+Original plugin description follows:
+
+---
 
 Capacitor community plugin for speech recognition.
 

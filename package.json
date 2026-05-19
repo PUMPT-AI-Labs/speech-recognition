@@ -1,7 +1,7 @@
 {
-  "name": "@capacitor-community/speech-recognition",
-  "version": "7.0.1",
-  "description": "A native plugin for speech recognition",
+  "name": "@pumpt-ai-labs/capacitor-speech-recognition",
+  "version": "8.0.0",
+  "description": "A native plugin for speech recognition. Fork of @capacitor-community/speech-recognition with Capacitor 8 support.",
   "main": "dist/plugin.cjs.js",
   "module": "dist/esm/index.js",
   "types": "dist/esm/index.d.ts",
@@ -11,24 +11,27 @@
     "android/build.gradle",
     "dist/",
     "ios/Plugin/",
-    "CapacitorCommunitySpeechRecognition.podspec"
+    "PumptCapacitorSpeechRecognition.podspec"
   ],
   "author": "Priyank Patel <priyank.patel@stackspace.ca>",
   "contributors": [
-    "Matteo Padovano <mrbatista@users.noreply.github.com>"
+    "Matteo Padovano <mrbatista@users.noreply.github.com>",
+    "PUMPT AI Labs (Capacitor 8 fork)"
   ],
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/capacitor-community/speech-recognition.git"
+    "url": "git+https://github.com/PUMPT-AI-Labs/speech-recognition.git"
   },
   "bugs": {
-    "url": "https://github.com/capacitor-community/speech-recognition/issues"
+    "url": "https://github.com/PUMPT-AI-Labs/speech-recognition/issues"
   },
   "keywords": [
     "capacitor",
     "plugin",
-    "native"
+    "native",
+    "speech-recognition",
+    "capacitor-8"
   ],
   "scripts": {
     "verify": "npm run verify:ios && npm run verify:android && npm run verify:web",
@@ -48,11 +51,11 @@
     "release": "commit-and-tag-version"
   },
   "devDependencies": {
-    "@capacitor/android": "^7.0.0",
-    "@capacitor/cli": "^7.0.0",
-    "@capacitor/core": "^7.0.0",
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/cli": "^8.0.0",
+    "@capacitor/core": "^8.0.0",
     "@capacitor/docgen": "^0.3.0",
-    "@capacitor/ios": "^7.0.0",
+    "@capacitor/ios": "^8.0.0",
     "@ionic/eslint-config": "^0.4.0",
     "@ionic/prettier-config": "^4.0.0",
     "@ionic/swiftlint-config": "^2.0.0",
@@ -63,10 +66,10 @@
     "rimraf": "^6.0.1",
     "rollup": "^4.30.1",
     "swiftlint": "^2.0.0",
-    "typescript": "4.1.5"
+    "typescript": "~5.8.0"
   },
   "peerDependencies": {
-    "@capacitor/core": ">=7.0.0"
+    "@capacitor/core": ">=8.0.0"
   },
   "prettier": "@ionic/prettier-config",
   "swiftlint": "@ionic/swiftlint-config",
