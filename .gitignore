@@ -1,5 +1,15 @@
 # node files
-dist
+# PUMPT-AI-Labs fork (2026-05-20): dist/ INCLUDED on purpose. When PUMPT
+# consumers install this plugin via git URL (`npm install
+# github:PUMPT-AI-Labs/speech-recognition#v8.0.0-pumpt.0`), npm clones the
+# repo + reads package.json's `main`/`module`/`types` paths — which all
+# point inside dist/. npm does NOT auto-run the package's build script for
+# git-URL installs (unlike npm-registry installs where `prepublishOnly`
+# fires). The simplest fix is to commit the built dist/ + retag each time
+# the fork is rebuilt. Alternative would be a `prepare` script (npm runs
+# that after git install) but it's brittle on machines with different
+# TypeScript versions. See FORK_NOTES.md.
+# dist
 node_modules
 
 # iOS files

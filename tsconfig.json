@@ -1,4 +1,5 @@
 {
+  "//": "PUMPT-AI-Labs fork (2026-05-20): added skipLibCheck=true because the bundled @types/node + lib.dom.d.ts have a duplicate AbortSignal declaration mismatch when TS 5.8 is paired with @types/node>=20. This is a node_modules-only diagnostic that has no effect on the plugin's own types — skipping lib checks is the standard workaround. See FORK_NOTES.md for the full upgrade context.",
   "compilerOptions": {
     "allowUnreachableCode": false,
     "declaration": true,
@@ -12,6 +13,7 @@
     "noUnusedParameters": true,
     "outDir": "dist/esm",
     "pretty": true,
+    "skipLibCheck": true,
     "sourceMap": true,
     "strict": true,
     "target": "es2017"
